@@ -1,0 +1,221 @@
+.nav {
+  background-color: purple;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.link {
+  display: flex;
+  gap: 20px;
+}
+
+.link a {
+  color: white;      
+  text-decoration: none;   
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.link a:hover {
+  color: yellow;  
+}
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.perfume-card {
+  width: 30%;
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  padding: 10px;
+}
+
+.perfume-lists {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.perfume-card h4 {
+  margin: 10px;
+  font-size: 20px;
+  color: #222;
+}
+
+.perfume-card p {
+  font-size: 20px;
+  color: #590d0d;
+  margin: 0;
+}
+
+.perfume {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 20px;
+  color: #0b0101;
+}
+.perfume-card h4:hover{
+  color: rgb(225, 79, 7);
+}
+.perfume-card p:hover{
+  color: rgb(94, 32, 153);
+}
+.off{
+  text-align: center;
+  font-family:initial;
+}   
+.para{
+  font-size: 30px;
+  margin-top: 60px;
+  margin-left: 100px;
+  font-weight: bold;
+
+}
+/* Offers container */
+.offers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+}
+
+/* Each offer item */
+.offer-item {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.offer-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Offer images */
+.offer-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Offer buttons */
+.offer-item button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #e91e63;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.offer-item button:hover {
+  background-color: #d81b60;
+}
+
+/* Cart items container */
+.cart-item {
+  background-color: #fff;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Cart item text */
+.cart-item h4 {
+  margin: 0 0 5px 0;
+}
+
+.cart-item p {
+  margin: 2px 0;
+}
+
+/* Cart buttons */
+.cart-item button {
+  margin-left: 5px;
+  padding: 3px 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  background-color: #e91e63;
+  color: #fff;
+  cursor: pointer;
+}
+
+.cart-item button:hover {
+  background-color: #d81b60;
+}
+
+/* Login Page Container */
+.login-container {
+  width: 300px;
+  max-width: 90%;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Login Heading */
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Labels */
+.login-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+  color: #555;
+}
+
+/* Input Fields */
+.login-container input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Login Button */
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background-color: #6a1b9a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-container button:hover {
+  background-color: #4a148c;
+}
